@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Temporary/work-in-progress scripts
+download_table_with_zip.py
+
+# Claude Code working directory
+.claude/
+
+# Log files
+*.log
+scrape_log.txt
+
+# Virtual environments
+.venv
+
+# Environment variables and secrets
+.env
+.env.local
+*.ini
+
+# pystatis config (if accidentally copied to project)
+.pystatis/
+config.ini
+
+# Data files (downloaded by scripts)
+data/*
+!data/.gitkeep
+
+# Hebesatz data files (large, can be re-downloaded)
+data/hebesatz_data.json
+data/hebesatz_data.csv
+data/hebesatz_raw.csv
+data/hebesatz_raw.zip
+data/hebesatz_sample.json
+data/hebesatz_sample.csv

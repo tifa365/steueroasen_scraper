@@ -1,0 +1,23 @@
+[project]
+name = "steueroasen_scraper"
+version = "0.1.0"
+description = "Scraper for company tax haven data from steueroasen.watch and Hebesatz data from GENESIS Regionaldatenbank"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+keywords = ["tax", "germany", "municipalities", "scraper", "genesis", "statistics"]
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+
+[project.urls]
+Repository = "https://github.com/yourusername/steueroasen"
+Documentation = "https://github.com/yourusername/steueroasen#readme"
+
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "lxml>=6.0.2",
+    "pystatis>=0.5.4",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.5",
+]
